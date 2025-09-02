@@ -34,8 +34,8 @@ Para termos uma visão mais contextualizada, vamos imaginar as capacidades espec
 -   devoluções
 
 Os Desenhos estão nos seguintes caminhos:\
-    - [Arquitetura de Negócio](./doc/desafio-arquiteto-solucao-jun25-FernandoPinheiro.html) - neste desenho é apresentada uma visão integradas das necessidades do negócio, da estratégia do negócio, através do mapa de capacidades, da arquitetura do negócio, essencial para esse desafio e a conexão com a arquitetura funcional(aplicacional)\
-    - [Arquitetura de Solução](./doc/Desenho%20de%20Solução.drawio) - neste desenho temos o melhor detalhamento da arquitetura funcional, a primeira aba ()
+    - [Arquitetura de Negócio](./doc/desafio-arquiteto-solucao-jun25-FernandoPinheiro.html) - neste desenho é apresentada uma visão integradas das necessidades do negócio, da estratégia do negócio, através do mapa de capacidades, da arquitetura do negócio, essencial para esse desafio e a conexão com a arquitetura funcional(aplicacional). Obs.: para esse desenho foi utilizada a ferraemnta architool, com a linguagem archimate\
+    - [Arquitetura de Solução](./doc/Desenho%20de%20Solução.drawio) - neste desenho temos o melhor detalhamento da arquitetura funcional, a primeira aba [Visão Funcional (C4 Model)] com os diagramas de contexto (c4) e container (c4). Na aba [Deploy], temos a visão de instalação, ambiente de execução e segregação de redes, para essa solução. Obs.: para esse desenho foi utilizada a ferramenta Draw.io\
 
 ### ADRs
 
@@ -46,4 +46,4 @@ Os Desenhos estão nos seguintes caminhos:\
     - Justificativa: O sistema de checkout tem apenas a finalidade de ilustrar dois casos de uso escolhidos para o desafio, logo, o foco será no detalhamento e construção do Sistema contábil.
 
 - ADR-0003: Modelo de contabilidade com base em eventos cotábeis e roteiros contábeis
-    - Justificativa: No sistema contábil utilizaremos o conceito de evento contábil, onde um evento contábil (uma venda, por exemplo) será recebido pelo sistema contábil que terá internamente o conceito de roteiros contábies, que são efetivamente as movientações de débito e credito nas contas contábeis, inclusive Caixa. Com isso, não precisaremos vazar o domínio contábil para sistemas que não são especializados em contabilidade e assim mantemos a responsabilidade centralizada e privada ao sistema contábil. Com isso, o sistema contábil fornecerá uma interface simples e intuitiva para os demais sistemas, como o sistema de checkout, por exemplo.
+    - Justificativa: No sistema contábil utilizaremos o conceito de evento contábil, onde um evento contábil (uma venda, por exemplo) será recebido pelo sistema contábil que terá internamente o conceito de roteiros contábies, que são efetivamente as movientações de débito e credito nas contas contábeis, inclusive Caixa. Com isso, não precisaremos vazar o domínio contábil para sistemas que não são especializados em contabilidade e assim mantemos a responsabilidade centralizada e privada ao sistema contábil. Logo, o sistema contábil fornecerá uma interface simples e intuitiva para os demais sistemas, como o sistema de checkout, por exemplo.
