@@ -33,7 +33,14 @@
     <element xsi:type="archimate:BusinessRole" name="Aprovador de acessos" id="id-6bce80528fd44faeb391a1cb3790c085"/>
     <element xsi:type="archimate:BusinessProcess" name="Fluxo de aprovação de alteração de segurança" id="id-f1013d2bf88b4739b67dcf47543ca330"/>
   </folder>
-  <folder name="Application" id="id-663a4356d3534c62b3387e5bdab191af" type="application"/>
+  <folder name="Application" id="id-663a4356d3534c62b3387e5bdab191af" type="application">
+    <element xsi:type="archimate:ApplicationInterface" name="Checkout application Web" id="id-07f62c9b33094f1a9754b41f3d2ad381"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Checkout application" id="id-37cbd38291dc415fbb346157d0639dee"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Checkout backoffice" id="id-f4113f533a574983a8f4b40ef79484c1"/>
+    <element xsi:type="archimate:ApplicationProcess" name="Registra a Venda" id="id-62d5ce9abfdd4d4c9a4845978afd8c6e"/>
+    <element xsi:type="archimate:ApplicationService" name="Application Service" id="id-153a5c83917a449c90b93c4a3cd71e7a"/>
+    <element xsi:type="archimate:ApplicationService" name="Application Service" id="id-cf7ff9f6106343dda88b3df8e9278d41"/>
+  </folder>
   <folder name="Technology &amp; Physical" id="id-be5da98bc051411798745c3fea3de859" type="technology"/>
   <folder name="Motivation" id="id-e2a80f13371d489f8e1a9845b039cb3a" type="motivation">
     <element xsi:type="archimate:Stakeholder" name="Comerciante" id="id-7dd0edf8def14ecf80908e7a38974f0d"/>
@@ -113,11 +120,14 @@ Teremos quatro mecanismos de segurança principais:
     <element xsi:type="archimate:FlowRelationship" id="id-216c22b5f25d410595f55494c3bba340" source="id-6228de7a457043d4b3a6cab4c206b759" target="id-f1013d2bf88b4739b67dcf47543ca330"/>
     <element xsi:type="archimate:FlowRelationship" id="id-0e5319c77dc64a20b34e42c8805094f6" source="id-8a9e012323644386a17c3f72e5a662dc" target="id-f1013d2bf88b4739b67dcf47543ca330"/>
     <element xsi:type="archimate:AssignmentRelationship" id="id-82c6dca7555d42ae8302b0640564285b" source="id-6bce80528fd44faeb391a1cb3790c085" target="id-f1013d2bf88b4739b67dcf47543ca330"/>
+    <element xsi:type="archimate:ServingRelationship" id="id-00d7ff9f6773439794aa4cec324caea0" source="id-07f62c9b33094f1a9754b41f3d2ad381" target="id-869179bc0ac841d2b659aaa1774eb8d6"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-e9f45ff4f3f44e5698eea4955396d17b" source="id-37cbd38291dc415fbb346157d0639dee" target="id-07f62c9b33094f1a9754b41f3d2ad381"/>
+    <element xsi:type="archimate:CompositionRelationship" id="id-86ef8a56e70e42fabdbc8c90d5f2d3d2" source="id-37cbd38291dc415fbb346157d0639dee" target="id-f4113f533a574983a8f4b40ef79484c1"/>
   </folder>
   <folder name="Views" id="id-557f271893e14a2dbc1d8bb430d72eab" type="diagrams">
     <element xsi:type="archimate:ArchimateDiagramModel" name="Capability Model" id="id-ef122c6154ee45e1bb58061ded033f1d" connectionRouterType="2">
       <child xsi:type="archimate:DiagramObject" id="id-eb8eb925199841ad8d3c91ee1076ff1c" archimateElement="id-7dd0edf8def14ecf80908e7a38974f0d">
-        <bounds x="372" y="-192" width="120" height="55"/>
+        <bounds x="368" y="-192" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="id-54b7dfee503948c48e572aa8a80cf396" source="id-eb8eb925199841ad8d3c91ee1076ff1c" target="id-8fc70e4b1cfd4547a58693ef58ee346f" archimateRelationship="id-333cc3daef46465bb54359a2c389b525"/>
         <sourceConnection xsi:type="archimate:Connection" id="id-f579a527938c484fbd69ffe7cc0b6fa5" source="id-eb8eb925199841ad8d3c91ee1076ff1c" target="id-6b6b5adec4f946ed89786c65e650add8" archimateRelationship="id-d0185df500524635ad8000eeb76c6433"/>
         <sourceConnection xsi:type="archimate:Connection" id="id-6c54c8e7ff26438ca78004f7248ea61d" source="id-eb8eb925199841ad8d3c91ee1076ff1c" target="id-747197522b904cd49303fbaba014f343" archimateRelationship="id-6716a0cc526141f382fa0ec5f70cad05"/>
@@ -149,7 +159,7 @@ Teremos quatro mecanismos de segurança principais:
           <sourceConnection xsi:type="archimate:Connection" id="id-1ba303ed00144928918ef391481237ae" source="id-65617439ef1d49aba937d5d33c2e8d55" target="id-15368fdabebd421eb46af30df90e05be" archimateRelationship="id-5c7bfa4e54cc4a71b299478724d3d4af"/>
           <sourceConnection xsi:type="archimate:Connection" id="id-a57393828b5c452096ada6f490a91d10" source="id-65617439ef1d49aba937d5d33c2e8d55" target="id-22b2f7516b7745189719161838ea7751" archimateRelationship="id-8ada959ce43a42f39c4aa76f4bca9952"/>
         </child>
-        <child xsi:type="archimate:DiagramObject" id="id-e754678deba143f28f0c128bf3813e9d" archimateElement="id-869179bc0ac841d2b659aaa1774eb8d6">
+        <child xsi:type="archimate:DiagramObject" id="id-e754678deba143f28f0c128bf3813e9d" targetConnections="id-49b2f6fa275749ecaf75efa96a92851b" archimateElement="id-869179bc0ac841d2b659aaa1774eb8d6">
           <bounds x="564" y="156" width="120" height="55"/>
           <sourceConnection xsi:type="archimate:Connection" id="id-d79fe779f4e94d21b25d527c2c7681bc" source="id-e754678deba143f28f0c128bf3813e9d" target="id-65617439ef1d49aba937d5d33c2e8d55" archimateRelationship="id-9c8b17e6e85841e08c09337bc6ae8cd0"/>
           <sourceConnection xsi:type="archimate:Connection" id="id-314aa5061a7a4912871c15871164af28" source="id-e754678deba143f28f0c128bf3813e9d" target="id-39d1833631134de88bcca1aaf3d64dbd" archimateRelationship="id-1e5d65f8898a4a62a429e46c6798eab1"/>
@@ -229,6 +239,24 @@ Teremos quatro mecanismos de segurança principais:
           <feature name="lineAlpha" value="235"/>
           <content>Domínios Funcionais</content>
         </child>
+        <child xsi:type="archimate:DiagramObject" id="id-31b78c3d4f204108898871dc32600b7e" targetConnections="id-36abb45c2cbb4509bc35e22bac10aa3c" archimateElement="id-07f62c9b33094f1a9754b41f3d2ad381">
+          <bounds x="564" y="84" width="120" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-49b2f6fa275749ecaf75efa96a92851b" source="id-31b78c3d4f204108898871dc32600b7e" target="id-e754678deba143f28f0c128bf3813e9d" archimateRelationship="id-00d7ff9f6773439794aa4cec324caea0"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-e738c7540f0245a38e180c818668d27f" archimateElement="id-37cbd38291dc415fbb346157d0639dee">
+          <bounds x="564" y="192" width="120" height="55"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-36abb45c2cbb4509bc35e22bac10aa3c" source="id-e738c7540f0245a38e180c818668d27f" target="id-31b78c3d4f204108898871dc32600b7e" archimateRelationship="id-e9f45ff4f3f44e5698eea4955396d17b"/>
+          <sourceConnection xsi:type="archimate:Connection" id="id-17a3c8db9bf144e68a7efed687526eb3" source="id-e738c7540f0245a38e180c818668d27f" target="id-a28bc97fe6e549ce9dc7ede9162b9e98" archimateRelationship="id-86ef8a56e70e42fabdbc8c90d5f2d3d2"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-a28bc97fe6e549ce9dc7ede9162b9e98" targetConnections="id-17a3c8db9bf144e68a7efed687526eb3" archimateElement="id-f4113f533a574983a8f4b40ef79484c1">
+          <bounds x="564" y="276" width="120" height="55"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-38fb0cb6ce74470e8af7df953b9b0c18" archimateElement="id-62d5ce9abfdd4d4c9a4845978afd8c6e">
+          <bounds x="396" y="84" width="120" height="55"/>
+        </child>
+        <child xsi:type="archimate:DiagramObject" id="id-ef356e7184044d47837b907e051584b0" archimateElement="id-153a5c83917a449c90b93c4a3cd71e7a">
+          <bounds x="421" y="177" width="120" height="55"/>
+        </child>
       </child>
       <child xsi:type="archimate:DiagramObject" id="id-ae7408bf90c44ae89ebdb10841798ea4" targetConnections="id-25e58c5dce7e41f9b82bd04e9152e61b" archimateElement="id-7c238c260ea44a9c95e786eb3b08ed96">
         <bounds x="833" y="-192" width="133" height="55"/>
@@ -285,6 +313,9 @@ Teremos quatro mecanismos de segurança principais:
           <feature name="lineAlpha" value="235"/>
           <content>Capacidades de Negócio</content>
         </child>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="id-ceb0b38ca7c7471f9eefb05cb5bd423e" archimateElement="id-cf7ff9f6106343dda88b3df8e9278d41">
+        <bounds x="-336" y="811" width="120" height="55"/>
       </child>
     </element>
   </folder>
