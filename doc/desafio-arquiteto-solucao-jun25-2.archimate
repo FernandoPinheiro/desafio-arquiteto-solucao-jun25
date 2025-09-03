@@ -287,7 +287,7 @@ Teremos quatro mecanismos de segurança principais:
         </child>
       </child>
       <child xsi:type="archimate:Group" id="id-1bbaed6907eb445b879687275c16baa9" name="Application Architecture" textAlignment="1">
-        <bounds x="-322" y="876" width="1508" height="1081"/>
+        <bounds x="-322" y="876" width="1508" height="721"/>
         <child xsi:type="archimate:Note" id="id-2610afba309f407a86c8e88c9b7eb4dd" font="1|Sans|17.0|0|GTK|1|" textAlignment="1" borderType="2">
           <bounds x="12" y="24" width="397" height="48"/>
           <feature name="lineAlpha" value="235"/>
